@@ -1,0 +1,6 @@
+{
+  "name": "Process Detective",
+  "description": "B2B process mining & lead-time analytics engine for Oleg Khutoryansky (Göttingen). Deterministic DFG graph, variant analysis, lead times, bottleneck detection, and privacy-first local/AI reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
