@@ -53,7 +53,9 @@ Grenzen: USD 0,01 pro Aufruf; fünf Aufrufe und USD 0,05 pro Sitzung; 20 Aufrufe
 
 Die folgenden Abbildungen zeigen ausschließlich synthetische Testdaten.
 
-Screenshots werden nach Abschluss der Dokumentation unter `docs/` ergänzt.
+![Öffentliche Prozessanalyse mit synthetischen Bestelldaten](docs/process-detective-public.jpg)
+
+Abbildungs-ID: PD-DESKTOP-v1
 
 ## Bekannte Einschränkungen
 
